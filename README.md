@@ -227,13 +227,13 @@ If you have access to the source code:
 **Step 1 — Clone the Repository**
 
 ```bash
-git clone https://github.com/ayesha1332/Jarvis-.git
+git clone https://github.com/ayesha1332/RAHI
 ```
 
 **Step 2 — Navigate to the Project Directory**
 
 ```bash
-cd Jarvis-
+cd RAHI
 ```
 
 **Step 3 — Install Dependencies**
